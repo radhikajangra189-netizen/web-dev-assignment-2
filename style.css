@@ -1,0 +1,191 @@
+/* ===== Font & Base ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 180px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7fa;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+/* Skip link (hidden until focused) */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+    background-color: #ffffff;
+    padding: 6px;
+    z-index: 200;
+}
+
+
+/* ===== Header (sticky) ===== */
+header {
+    background-color: #1b4f9c;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* ===== Navigation ===== */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+nav ul li a:hover {
+    background-color: #ffffff;
+    color: #1b4f9c;
+}
+
+
+/* ===== Sections ===== */
+section {
+    padding: 30px 20px;
+    margin: 0 auto;
+    max-width: 700px;
+    border-bottom: 2px solid #dddddd;
+}
+
+h2 {
+    text-align: center;
+    color: #1b4f9c;
+}
+
+#about {
+    text-align: center;
+}
+
+/* Profile image */
+#about img {
+    border: 3px solid #1b4f9c;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ===== Projects ===== */
+#projects li {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #dddddd;
+}
+
+
+/* ===== Skills Table ===== */
+table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1b4f9c;
+    color: #ffffff;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #dddddd;
+}
+
+tr:nth-child(even) td {
+    background-color: #eef3fb;
+}
+
+
+/* ===== Contact Form ===== */
+#contact form {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #dddddd;
+}
+
+#contact label {
+    display: inline-block;
+    width: 80px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 8px;
+    margin: 6px 0;
+    border: 1px solid #cccccc;
+    width: 70%;
+}
+
+
+/* ===== Buttons ===== */
+button {
+    background-color: #1b4f9c;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #123a74;
+}
+
+
+/* ===== Back to Top (fixed) ===== */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #1b4f9c;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    background-color: #123a74;
+}
+
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1b4f9c;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
